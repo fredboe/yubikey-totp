@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.yubikey-totp" path="/org/gnome/shell/extensions/yubikey-totp/">
+    <key name="toggle-menu" type="as">
+      <default><![CDATA[['<Super>y']]]></default>
+      <summary>Tastenkürzel zum Öffnen des Menüs</summary>
+    </key>
+  </schema>
+</schemalist>

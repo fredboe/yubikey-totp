@@ -1,0 +1,8 @@
+{
+  "uuid": "yubikey-totp@local",
+  "name": "YubiKey TOTP",
+  "description": "TOTP-Codes vom YubiKey in der Oberleiste. Ein Klick kopiert den Code.",
+  "settings-schema": "org.gnome.shell.extensions.yubikey-totp",
+  "version": 5,
+  "shell-version":["45", "46", "47", "48", "49", "50", "51"]
+}
